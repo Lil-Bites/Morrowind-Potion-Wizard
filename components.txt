@@ -1,0 +1,87 @@
+Alit Hide,1,1,Drain Intelligence - Resist Poison - Telekinesis - Detect Animal
+Ampoule Pod,1,5,Water Walking - Paralyze - Detect Animal - Drain Willpower
+Ash Salts,0.1,2,Drain Agility - Resist Magicka - Cure Blight Disease - Resist Magicka
+Ash Yam,0.5,1,Fortify Intelligence - Fortify Strength - Resist Common Disease - Detect Key
+Bittergreen Petals,0.1,5,Restore Intelligence - Invisibility - Drain Endurance - Drain Magicka
+Black Anther,0.1,2,Drain Agility - Resist Fire - Drain Endurance - Light
+Black Lichen,0.1,2,Drain Strength - Resist Frost - Drain Speed - Cure Poison
+Bloat,0.1,5,Drain Magicka - Fortify Intelligence - Fortify Willpower - Detect Animal
+Bonemeal,0.2,2,Restore Agility - Telekinesis - Drain Fatigue - Drain Personality
+Bread,0.2,1,Restore Fatigue
+Bungler's Bane,0.5,1,Drain Speed - Drain Endurance - Dispel - Drain Strength
+Chokeweed,0.1,1,Drain Luck - Restore Fatigue - Cure Common Disease - Drain Willpower
+Coda Flower,0.1,23,Drain Personality - Levitate - Drain Intelligence - Drain Health
+Comberry,0.1,2,Drain Fatigue - Restore Magicka - Fire Shield - Reflect
+Corkbulb Root,0.1,5,Cure Paralyzation - Restore Health - Lightning Shield - Fortify Luck
+Corprus Weepings,0.1,50,Drain Fatigue - Fortify Luck - Drain Willpower - Restore Health
+Crab Meat,0.5,1,Restore Fatigue - Resist Shock - Lightning Shield - Restore Luck
+Daedra Skin,0.2,200,Fortify Strength - Cure Common Disease - Paralyze - Swift Swim
+Daedra's Heart,1,200,Restore Magicka - Fortify Endurance - Drain Agility - Night Eye
+Diamond,0.2,250,Drain Agility - Invisibility - Reflect - Detect Key
+Dreugh Wax,0.2,100,Fortify Strength - Restore Strength - Drain Luck - Drain Willpower
+Ectoplasm,0.1,10,Fortify Agility - Detect Animal - Drain Strength - Drain Health
+Emerald,0.2,150,Fortify Magicka - Restore Health - Drain Agility - Drain Endurance
+Fire Petal,0.1,2,Resist Fire - Drain Health - Spell Absorption - Paralyze
+Fire Salts,0.1,100,Drain Health - Fortify Agility - Resist Frost - Fire Shield
+Frost Salts,0.1,75,Drain Speed - Restore Magicka - Frost Shield - Resist Fire
+Ghoul Heart,0.5,150,Paralyze - Cure Poison - Fortify Attack
+Girith's Guar Hide,1,5,Drain Fatigue - Fortify Endurance - Restore Personality - Fortify Luck
+Gold Kanet,0.1,5,Drain Health - Burden - Drain Luck - Restore Strength
+Gravedust,0.1,1,Drain Intelligence - Cure Common Disease - Drain Magicka - Restore Endurance
+Green Lichen,0.1,1,Fortify Personality - Cure Common Disease - Drain Strength - Drain Health
+Guar Hide,1,5,Drain Fatigue - Fortify Endurance - Restore Personality - Fortify Luck
+Hackle-Lo Leaf,0.1,30,Restore Fatigue - Paralyze - Water Breathing - Restore Luck
+Heather,0.1,1,Restore Personality - Feather - Drain Speed - Drain Personality
+Hound Meat,1,2,Restore Fatigue - Fortify Fatigue - Reflect - Detect Enchantment
+Human Flesh,1,1,Fortify Health - Drain Intelligence - Drain Personality
+Hypha Facia,0.1,1,Drain Luck - Drain Agility - Drain Fatigue - Detect Enchantment
+Kagouti Hide,1,2,Drain Fatigue - Fortify Speed - Resist Common Disease - Night Eye
+Kresh Fiber,0.1,1,Restore Luck - Fortify Personality - Drain Magicka - Drain Speed
+Kwama Cuttle,0.1,2,Resist Poison - Drain Fatigue - Water Walking - Water Breathing
+Large Corprusmeat Hunk,1,0,Drain Fatigue - Drain Health - Drain Magicka
+Large Kwama Egg,2,2,Restore Fatigue - Paralyze - Frost Shield - Fortify Health
+Large Wrapped Corprusmeat,1,0,Drain Fatigue - Drain Health - Drain Magicka
+Luminous Russula,0.2,1,Water Breathing - Drain Fatigue - Poison
+Marshmerrow,0.1,1,Restore Health - Detect Enchantment - Drain Willpower - Drain Fatigue
+Marsus' Guar Hide,1,5,Drain Fatigue - Fortify Endurance - Restore Personality - Fortify Luck
+Medium Corprusmeat Hunk,0.5,0,Drain Fatigue - Drain Health - Drain Magicka
+Medium Wrapped Corprusmeat Hunk,0.5,0,Drain Fatigue - Drain Health - Drain Magicka
+Meteor Slime,0.1,10,Fortify Willpower - Cure Poison - Cure Blight Disease - Restore Willpower
+Moon Sugar,0.1,50,Fortify Speed - Dispel - Drain Endurance - Drain Luck
+Muck,0.1,1,Drain Intelligence - Detect Key - Drain Personality - Cure Common Disease
+Muffin,0.2,1,Restore Fatigue
+Netch Leather,1,1,Fortify Endurance - Fortify Intelligence - Drain Personality - Cure Paralyzation
+Pearl,0.2,100,Drain Agility - Dispel - Water Breathing - Resist Common Disease
+Poison,0.1,0,Weakness to Poison - Damage Health - Damage Fatigue - Poison
+Racer Plumes,0.1,20,Drain Willpower - Levitate
+Rat Meat,1,1,Drain Magicka - Paralyze - Cure Poison - Resist Poison
+Raw Ebony,10,200,Drain Agility - Cure Poison - Frost Shield - Restore Speed
+Raw Glass,2,200,Drain Intelligence - Drain Strength - Drain Speed - Fire Shield
+Red Lichen,0.1,25,Drain Speed - Light - Cure Common Disease - Drain Magicka
+Resin,0.1,10,Restore Health - Restore Speed - Burden - Resist Common Disease
+Roland's Tear,0.1,5,Drain Health - Burden - Drain Luck - Restore Strength
+Roobrush,0.1,1,Drain Willpower - Fortify Agility - Drain Health - Cure Poison
+Ruby,0.2,200,Drain Health - Feather - Restore Intelligence - Drain Agility
+Saltrice,0.1,1,Restore Fatigue - Fortify Magicka - Drain Strength - Restore Health
+Scales,0.2,2,Drain Personality - Water Walking - Restore Endurance - Swift Swim
+Scamp Skin,0.1,10,Drain Magicka - Cure Paralyzation - Restore Personality - Restore Strength
+Scathecraw,0.1,2,Drain Strength - Cure Poison - Drain Health - Restore Willpower
+Scrap Metal,10,20,Drain Health - Lightning Shield - Resist Shock - Restore Intelligence
+Scrib Jelly,0.1,10,Fortify Willpower - Cure Poison - Cure Blight Disease - Restore Willpower
+Scrib Jerky,0.2,5,Restore Fatigue - Fortify Fatigue - Burden - Swift Swim
+Scuttle,0.1,10,Restore Fatigue - Fortify Fatigue - Feather - Telekinesis
+Shalk Resin,0.1,50,Drain Fatigue - Fortify Health - Drain Personality - Fortify Speed
+Sload Soap,0.1,50,Drain Personality - Fortify Agility - Fire Shield - Restore Agility
+Small Corprusmeat Hunk,0.2,0,Drain Fatigue - Drain Health - Drain Magicka
+Small Kwama Egg,0.5,1,Restore Fatigue
+Small Wrapped Corprusmeat,0.2,0,Drain Fatigue - Drain Health - Drain Magicka
+Spore Pod,0.1,1,Drain Strength - Drain Fatigue - Detect Key - Paralyze
+Stoneflower Petals,0.1,1,Restore Strength - Fortify Magicka - Drain Luck - Fortify Personality
+Trama Root,0.1,10,Restore Willpower - Levitate - Drain Magicka - Drain Speed
+Treated Bittergreen Petals,0.1,10,Restore Intelligence - Drain Magicka - Drain Endurance - Invisibility
+Vampire Dust,0.1,500,Fortify Health - Fortify Strength - Spell Absorption - Vampirism
+Violet Coprinus,0.5,1,Water Walking - Drain Fatigue - Poison
+Void Salts,0.1,100,Restore Magicka - Spell Absorption - Paralyze - Drain Endurance
+Wickwheat,0.1,1,Restore Health - Fortify Willpower - Paralyze - Damage Intelligence
+Willow Anther,0.1,10,Drain Personality - Frost Shield - Cure Common Disease - Cure Paralyzation
+Wrapped Corprusmeat Hunk,0.0,0,Drain Fatigue - Drain Health - Drain Magicka

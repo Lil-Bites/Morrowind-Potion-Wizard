@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Potion Wizard</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer type="module" src="script.js"></script>
+    
+
+</head>
+
+<body>
+    <script>
+        // Check if the code has run before
+        if (!localStorage.getItem('hasCodeRunBefore')) {
+            // Set a flag in localStorage to indicate that the code has run
+            localStorage.setItem('hasCodeRunBefore', 'true');
+            // Call the function to read ingredients from the file
+            readIngredientsFromFile();
+        }
+    </script>
+    <h1>Potion Project</h1>
+    <h2>Potions List</h2>
+    <p>Select the Potions you would like to brew and 'll show you the ingredients to seek</p>
+    <ul>
+        <button id="potion1" class="potion">Potion 1</button>
+        <button id="potion2" class="potion">Potion 2</button>
+        <button id="potion3" class="potion">Potion 3</button>
+    </ul>
+
+    <h3>Ingredients</h3>
+    <p>Here are the ingredients you will need to brew your potions:</p>
+    <ul id="toGetList"></ul>
+
+    <h2>Ingredients List</h2>
+    <p>Select the ingredients you have and Ill tell you what potions you can brew.  </p>
+    <ul>
+        <button id="ingredient1" class="ingredient">ingredient 1</button>
+        <button id="ingredient2" class="ingredient">ingredient 2</button>
+        <button id="ingredient3" class="ingredient">ingredient 3</button>
+    </ul>
+
+    <h3>Potions</h3>
+    <p>Here are the potions you can brew with the ingredients you have:</p>
+    <ul id="canBrewList"></ul>>
+
+
+</body>
+
+</html>
