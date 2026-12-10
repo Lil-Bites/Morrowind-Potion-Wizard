@@ -1,23 +1,20 @@
 //Next Steps: find potion from activeIngredientList, find ingredients from activePotionList
 // get readIngredientsFromFile() to run once when page is loaded.
-
-// File-System (fs) module is used to read and write files in Node.js.
-import fs from 'fs';
+console.log('script.js loaded');
 
 const btnElList = document.querySelectorAll('.potion,.ingredient');
-const ingredients = readIngredientsFromFile();
+let ingredients;
 const activeIngredientList = [];
 const activePotionList = [];
 const toGetList = document.getElementById('toGetList');
 const toBrewList = document.getElementById('canBrewList');
 
 window.onload = function() {
+    console.log("window.onload start");
     // Read ingredients from the file and log them to the console
-    if (!('hasCodeRunBefore' in localStorage)) {
-        localStorage.setItem('hasCodeRunBefore', true);
-        const ingredients = readIngredientsFromFile();
+    readIngredientsFromFile().then(ingredients => {
         console.log(ingredients);
-    }
+    
 };
 
 // The format for the components is as follows:
@@ -34,18 +31,25 @@ class Ingredient {
     }
 }
 
-function readIngredientsFromFile() {
-    const data = fs.readFileSync('./components.txt', 'utf8');
-    const lines = data.split('\n');
-    const ingredients = [];
-    for (let i = 0; i < lines.length; i++) {
-        const line = lines[i].trim();
-        if (line) {
-            const [name, weight, value, effects] = line.split(', ');
-            ingredients.push(new Ingredient(name, parseFloat(weight), parseInt(value), effects.split(' – ')));
-        }
-    }
-    return ingredients;
+async function readIngredientsFromFile(path = 'components.txt') {
+
+    const response = await fetch(path);
+    const text = await response.text();
+
+    return text
+    .split('\n')
+    .map(line => line.trim())
+    .filter(line => line.length > 0)
+    .map(line => {
+        const [name, weight, value, effects] = line.split(',');
+        return {
+            name,
+            weight: parseFloat(weight),
+            value: parseFloat(value),
+            effects: effects.split(' - ').map(e => e.trim()),
+        };
+    });
+    console.log("readIngredientsFromFile has run");
 }
 
 btnElList.forEach((btnEl) => {
@@ -76,7 +80,7 @@ btnElList.forEach((btnEl) => {
     });
 });
 
-//ToDo: get to post ingrident names from activeIngredientList
+
 function add2toGetList(ingredientName) {
     const name = ingredientName;
     const nameList = document.getElementById('toGetList');

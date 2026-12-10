@@ -10,28 +10,29 @@
 
     <title>Potion Wizard</title>
     <link rel="stylesheet" href="style.css">
-    <script defer type="module" src="script.js"></script>
+    <script defer src="script.js"></script>
     
 
 </head>
 
 <body>
-    <script>
+    <!-- <script defer>
         // Check if the code has run before
         if (!localStorage.getItem('hasCodeRunBefore')) {
             // Set a flag in localStorage to indicate that the code has run
             localStorage.setItem('hasCodeRunBefore', 'true');
             // Call the function to read ingredients from the file
             readIngredientsFromFile();
+            
         }
-    </script>
+    </script> -->
     <h1>Potion Project</h1>
     <h2>Potions List</h2>
     <p>Select the Potions you would like to brew and 'll show you the ingredients to seek</p>
     <ul>
-        <button id="potion1" class="potion">Potion 1</button>
-        <button id="potion2" class="potion">Potion 2</button>
-        <button id="potion3" class="potion">Potion 3</button>
+        <button id="Potion of Healing" class="potion">Potion of Healing</button>
+        <button id="Potion of Speed" class="potion">Potion of Speed</button>
+        <button id="Potion of Stamina" class="potion">Potion of Stamina</button>
     </ul>
 
     <h3>Ingredients</h3>
@@ -41,9 +42,94 @@
     <h2>Ingredients List</h2>
     <p>Select the ingredients you have and Ill tell you what potions you can brew.  </p>
     <ul>
-        <button id="ingredient1" class="ingredient">ingredient 1</button>
-        <button id="ingredient2" class="ingredient">ingredient 2</button>
-        <button id="ingredient3" class="ingredient">ingredient 3</button>
+        <button id="AlitHide" class="ingredient">Alit Hide</button>
+        <button id="AmpoulePod" class="ingredient">Ampoule Pod</button>
+        <button id="AshSalts" class="ingredient">Ash Salts</button>
+        <button id="AshYam" class="ingredient">Ash Yam</button>
+        <button id="BittergreenPetals" class="ingredient">Bittergreen Petals</button>
+        <button id="BlackAnther" class="ingredient">Black Anther</button>
+        <button id="BlackLichen" class="ingredient">Black Lichen</button>
+        <button id="Bloat" class="ingredient">Bloat</button>
+        <button id="Bonemeal" class="ingredient">Bonemeal</button>
+        <button id="Bread" class="ingredient">Bread</button>
+        <button id="BunglersBane" class="ingredient">Bungler's Bane</button>
+        <button id="Chokeweed" class="ingredient">Chokeweed</button>
+        <button id="CodaFlower" class="ingredient">Coda Flower</button>
+        <button id="Comberry" class="ingredient">Comberry</button>
+        <button id="CorkbulbRoot" class="ingredient">Corkbulb Root</button>
+        <button id="CorprusWeepings" class="ingredient">Corprus Weepings</button>
+        <button id="CrabMeat" class="ingredient">Crab Meat</button>
+        <button id="DaedraSkin" class="ingredient">Daedra Skin</button>
+        <button id="DaedrasHeart" class="ingredient">Daedra's Heart</button>
+        <button id="Diamond" class="ingredient">Diamond</button>
+        <button id="DreughWax" class="ingredient">Dreugh Wax</button>
+        <button id="Ectoplasm" class="ingredient">Ectoplasm</button>
+        <button id="Emerald" class="ingredient">Emerald</button>
+        <button id="FirePetal" class="ingredient">Fire Petal</button>
+        <button id="FireSalts" class="ingredient">Fire Salts</button>
+        <button id="FrostSalts" class="ingredient">Frost Salts</button>
+        <button id="GhoulHeart" class="ingredient">Ghoul Heart</button>
+        <button id="GirithsGuarHide" class="ingredient">Girith's Guar Hide</button>
+        <button id="GoldKanet" class="ingredient">Gold Kanet</button>
+        <button id="Gravedust" class="ingredient">Gravedust</button>
+        <button id="GreenLichen" class="ingredient">Green Lichen</button>
+        <button id="GuarHide" class="ingredient">Guar Hide</button>
+        <button id="HackleLoLeaf" class="ingredient">Hackle-Lo Leaf</button>
+        <button id="Heather" class="ingredient">Heather</button>
+        <button id="HoundMeat" class="ingredient">Hound Meat</button>
+        <button id="HumanFlesh" class="ingredient">Human Flesh</button>
+        <button id="HyphaFacia" class="ingredient">Hypha Facia</button>
+        <button id="KagoutiHide" class="ingredient">Kagouti Hide</button>
+        <button id="KreshFiber" class="ingredient">Kresh Fiber</button>
+        <button id="KwamaCuttle" class="ingredient">Kwama Cuttle</button>
+        <button id="LargeCorprusmeatHunk" class="ingredient">Large Corprusmeat Hunk</button>
+        <button id="LargeKwamaEgg" class="ingredient">Large Kwama Egg</button>
+        <button id="LargeWrappedCorprusmeat" class="ingredient">Large Wrapped Corprusmeat</button>
+        <button id="LuminousRussula" class="ingredient">Luminous Russula</button>
+        <button id="Marshmerrow" class="ingredient">Marshmerrow</button>
+        <button id="MarsusGuarHide" class="ingredient">Marsus' Guar Hide</button>
+        <button id="MediumCorprusmeatHunk" class="ingredient">Medium Corprusmeat Hunk</button>
+        <button id="MediumWrappedCorprusmeatHunk" class="ingredient">Medium Wrapped Corprusmeat Hunk</button>
+        <button id="MeteorSlime" class="ingredient">Meteor Slime</button>
+        <button id="MoonSugar" class="ingredient">Moon Sugar</button>
+        <button id="Muck" class="ingredient">Muck</button>
+        <button id="Muffin" class="ingredient">Muffin</button>
+        <button id="NetchLeather" class="ingredient">Netch Leather</button>
+        <button id="Pearl" class="ingredient">Pearl</button>
+        <button id="Poison" class="ingredient">Poison</button>
+        <button id="RacerPlumes" class="ingredient">Racer Plumes</button>
+        <button id="RatMeat" class="ingredient">Rat Meat</button>
+        <button id="RawEbony" class="ingredient">Raw Ebony</button>
+        <button id="RawGlass" class="ingredient">Raw Glass</button>
+        <button id="RedLichen" class="ingredient">Red Lichen</button>
+        <button id="Resin" class="ingredient">Resin</button>
+        <button id="RolandsTear" class="ingredient">Roland's Tear</button>
+        <button id="Roobrush" class="ingredient">Roobrush</button>
+        <button id="Ruby" class="ingredient">Ruby</button>
+        <button id="Saltrice" class="ingredient">Saltrice</button>
+        <button id="Scales" class="ingredient">Scales</button>
+        <button id="ScampSkin" class="ingredient">Scamp Skin</button>
+        <button id="Scathecraw" class="ingredient">Scathecraw</button>
+        <button id="ScrapMetal" class="ingredient">Scrap Metal</button>
+        <button id="ScribJelly" class="ingredient">Scrib Jelly</button>
+        <button id="ScribJerky" class="ingredient">Scrib Jerky</button>
+        <button id="Scuttle" class="ingredient">Scuttle</button>
+        <button id="ShalkResin" class="ingredient">Shalk Resin</button>
+        <button id="SloadSoap" class="ingredient">Sload Soap</button>
+        <button id="SmallCorprusmeatHunk" class="ingredient">Small Corprusmeat Hunk</button>
+        <button id="SmallKwamaEgg" class="ingredient">Small Kwama Egg</button>
+        <button id="SmallWrappedCorprusmeat" class="ingredient">Small Wrapped Corprusmeat</button>
+        <button id="SporePod" class="ingredient">Spore Pod</button>
+        <button id="StoneflowerPetals" class="ingredient">Stoneflower Petals</button>
+        <button id="TramaRoot" class="ingredient">Trama Root</button>
+        <button id="TreatedBittergreenPetals" class="ingredient">Treated Bittergreen Petals</button>
+        <button id="VampireDust" class="ingredient">Vampire Dust</button>
+        <button id="VioletCoprinus" class="ingredient">Violet Coprinus</button>
+        <button id="VoidSalts" class="ingredient">Void Salts</button>
+        <button id="Wickwheat" class="ingredient">Wickwheat</button>
+        <button id="WillowAnther" class="ingredient">Willow Anther</button>
+        <button id="WrappedCorprusmeatHunk" class="ingredient">Wrapped Corprusmeat Hunk</button>
+
     </ul>
 
     <h3>Potions</h3>
