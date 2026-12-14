@@ -147,13 +147,15 @@ function add2ActiveIngredients(ingredientName) {
 }
 
 function rmActiveIngredient(ingredientName) {
-    const index = activeIngredientList.indexOf(ingredientName);
+    const index = activeIngredientList.findIndex(i => i.name === ingredientName);
     if (index !== -1) {
         activeIngredientList.splice(index, 1);
+        console.log(activeIngredientList);
     }
 }
 
-function check4Potions(ingredientName){
+function check4Potions(){
+    
 
 }
 
