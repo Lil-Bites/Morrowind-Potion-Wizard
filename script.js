@@ -1,21 +1,14 @@
 //Next Steps: find potion from activeIngredientList, find ingredients from activePotionList
 // get readIngredientsFromFile() to run once when page is loaded.
-console.log('script.js loaded');
+
 
 const btnElList = document.querySelectorAll('.potion,.ingredient');
-let ingredients;
 const activeIngredientList = [];
 const activePotionList = [];
 const toGetList = document.getElementById('toGetList');
 const toBrewList = document.getElementById('canBrewList');
+let ingredients;
 
-window.onload = function() {
-    console.log("window.onload start");
-    // Read ingredients from the file and log them to the console
-    readIngredientsFromFile().then(ingredients => {
-        console.log(ingredients);
-    
-};
 
 // The format for the components is as follows:
 // Component Name
@@ -30,6 +23,17 @@ class Ingredient {
         this.effects = effects;
     }
 }
+
+
+window.onload = function() {
+    console.log("window.onload start");
+    // Read ingredients from the file and log them to the console
+    readIngredientsFromFile().then(results => {
+        ingredients = results;
+        console.log("loaded: ", ingredients);
+    })
+};
+
 
 async function readIngredientsFromFile(path = 'components.txt') {
 
@@ -49,30 +53,32 @@ async function readIngredientsFromFile(path = 'components.txt') {
             effects: effects.split(' - ').map(e => e.trim()),
         };
     });
-    console.log("readIngredientsFromFile has run");
+
 }
 
 btnElList.forEach((btnEl) => {
     btnEl.addEventListener('click', () => {
+        let btnClass = btnEl.classList;
+        let ingredientName = btnEl.textContent;
 
-        if (!btnEl.classList.contains('active')) {
+        if (!btnClass.contains('active')) {
             
-            if (btnEl.classList.contains('potion')) {
-                add2ActivePotionList(btnEl.textContent);
-                add2toGetList(btnEl.textContent);
-            }else if (btnEl.classList.contains('ingredient')) {
-                add2ActiveIngredients(btnEl.textContent);
-                add2canBrewList(btnEl.textContent);
+            if (btnClass.contains('potion')) {
+                add2ActivePotionList(ingredientName);
+                add2toGetList(ingredientName);
+            }else if (btnClass.contains('ingredient')) {
+                add2ActiveIngredients(ingredientName);
+                add2canBrewList(ingredientName);
             }
 
-        }else if (btnEl.classList.contains('active')) {
+        }else if (btnClass.contains('active')) {
             
-            if(btnEl.classList.contains('potion')) {
-                rmActivePotion(btnEl.textContent);
-                rmtoGetList(btnEl.textContent);
-            }else if (btnEl.classList.contains('ingredient')) {
-                rmActiveIngredient(btnEl.textContent);
-                rmcanBrewList(btnEl.textContent);
+            if(btnClass.contains('potion')) {
+                rmActivePotion(ingredientName);
+                rmtoGetList(ingredientName);
+            }else if (btnClass.contains('ingredient')) {
+                rmActiveIngredient(ingredientName);
+                rmcanBrewList(ingredientName);
             }
             
         }
@@ -133,8 +139,10 @@ function rmActivePotion(potionName) {
 }
 
 function add2ActiveIngredients(ingredientName) {
-    if (!activeIngredientList.includes(ingredientName)) {
-        activeIngredientList.push(ingredientName);
+    let ing = findIngredient(ingredientName)
+    if (!activeIngredientList.includes(ing)) {
+        activeIngredientList.push(ing);
+        console.log(activeIngredientList);
     }
 }
 
@@ -145,3 +153,17 @@ function rmActiveIngredient(ingredientName) {
     }
 }
 
+function check4Potions(ingredientName){
+
+}
+
+function findIngredient(ingredientName){
+    let ing = ingredients.find(i => i.name === ingredientName);
+
+    if(!ing){
+        console.warn('Ingredient not found:', ingredientName);
+    }else if(!activeIngredientList.includes(ing)){
+        return ing;
+    }
+   
+}
